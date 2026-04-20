@@ -1,0 +1,31 @@
+{
+    "name": "mcp-web-reader",
+    "version": "2.0.0",
+    "description": "CLI for reading web content with Jina Reader, local parser, and browser fallback",
+    "main": "dist/index.js",
+    "bin": {
+      "web-reader": "dist/index.js"
+    },
+    "type": "module",
+    "scripts": {
+      "build": "tsc",
+      "start": "node dist/index.js --help",
+      "dev": "tsc --watch",
+      "test": "npm run build && node --test"
+    },
+    "keywords": ["cli", "web-scraping", "jina-reader", "playwright"],
+    "author": "Your Name",
+    "license": "MIT",
+    "dependencies": {
+      "node-fetch": "^3.3.2",
+      "jsdom": "^24.0.0",
+      "turndown": "^7.1.3",
+      "playwright": "^1.40.0"
+    },
+    "devDependencies": {
+      "@types/node": "^20.0.0",
+      "@types/jsdom": "^21.1.6",
+      "@types/turndown": "^5.0.4",
+      "typescript": "^5.3.3"
+    }
+  }
